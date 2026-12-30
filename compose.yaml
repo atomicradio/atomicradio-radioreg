@@ -1,0 +1,8 @@
+services:
+  atomicradio-radioreg:
+    image: ghcr.io/atomicradio/atomicradio-radioreg:latest
+    container_name: atomicradio-radioreg
+    restart: unless-stopped
+    init: true
+    environment:
+      NODE_ENV: production
